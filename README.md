@@ -1,4 +1,4 @@
-# enuraktass
+# anuraktass
 Yapay Zeka & Makine Öğrenmesi
 # 👋 Merhaba, Ben Emine Nur Aktaş
 
